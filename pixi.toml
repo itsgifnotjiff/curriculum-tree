@@ -1,0 +1,17 @@
+[workspace]
+name = "curriculum-tree"
+version = "0.1.0"
+description = "Bilingual Quebec Curriculum Constellation Skill Tree & Timeline (Maternelle -> Vanier -> McGill / Concordia)"
+channels = ["conda-forge"]
+platforms = ["win-64", "osx-arm64", "osx-64", "linux-64"]
+
+[dependencies]
+nodejs = ">=22,<25"
+
+[tasks]
+npm-install = "npm install"
+dev = { cmd = "npm run dev", depends-on = ["npm-install"] }
+build = { cmd = "npm run build", depends-on = ["npm-install"] }
+preview = { cmd = "npm run preview", depends-on = ["build"] }
+test = { cmd = "npm run test", depends-on = ["npm-install"] }
+typecheck = { cmd = "npm run typecheck", depends-on = ["npm-install"] }

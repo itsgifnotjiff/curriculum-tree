@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.pixi/
+*.local
+.DS_Store
